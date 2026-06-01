@@ -1,0 +1,9 @@
+customtkinter
+pillow
+reportlab
+tensorflow
+numpy
+SpeechRecognition
+pyttsx3
+pyaudio
+requests
